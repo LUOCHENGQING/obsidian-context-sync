@@ -1,0 +1,13 @@
+{
+  "vaultPath": "",
+  "vaultName": "",
+  "baseFolder": "20-项目/Antigravity上下文",
+  "compressThresholdTokens": 120000,
+  "obsidianOnlyThresholdTokens": 180000,
+  "autoSyncDeltaTokens": 40000,
+  "stopSyncMinTokens": 60000,
+  "fallbackCompressBytes": 450000,
+  "fallbackObsidianOnlyBytes": 750000,
+  "injectOnSessionStart": true,
+  "notifyUserInline": true
+}

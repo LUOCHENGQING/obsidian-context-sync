@@ -1,0 +1,25 @@
+{
+  "obsidian-context-sync": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./bin/run-node.sh ./scripts/hook-runner.mjs",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./bin/run-node.sh ./scripts/hook-runner.mjs",
+        "timeout": 8
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./bin/run-node.sh ./scripts/hook-runner.mjs",
+        "timeout": 8
+      }
+    ]
+  }
+}

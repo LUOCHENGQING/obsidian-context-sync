@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-context-sync",
+  "displayName": "Obsidian 上下文记忆同步",
+  "description": "连接桌面端 Obsidian 知识库：当对话上下文过长时自动压缩提取摘要存入 Obsidian，并在达到设定阈值后切换为仅从 Obsidian 状态看板读取「已做好 / 没做好 / 接下来要做什么」。",
+  "version": "1.0.0",
+  "author": {
+    "name": "LUOCHENGQING",
+    "url": "https://github.com/LUOCHENGQING"
+  },
+  "homepage": "https://github.com/LUOCHENGQING/obsidian-context-sync",
+  "repository": "https://github.com/LUOCHENGQING/obsidian-context-sync",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "查看当前 Obsidian 连接状态与上下文压缩阈值",
+    "立即压缩当前对话摘要并同步到桌面 Obsidian",
+    "从 Obsidian 看板读取当前已做好、没做好和下一步计划"
+  ]
+}

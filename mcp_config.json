@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "obsidian_context": {
+      "command": "bash",
+      "args": [
+        "${PLUGIN_ROOT}/bin/run-node.sh",
+        "${PLUGIN_ROOT}/scripts/mcp-server.mjs"
+      ],
+      "tools": {
+        "obsidian_status": { "eager": true },
+        "obsidian_read_state": { "eager": true },
+        "obsidian_save_checkpoint": { "eager": true },
+        "obsidian_compress_now": { "eager": true },
+        "obsidian_configure": { "eager": true },
+        "obsidian_open_in_app": { "eager": true }
+      }
+    }
+  }
+}
